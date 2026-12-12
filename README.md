@@ -1,5 +1,7 @@
 # Free 2027 Small Business & Real Estate Financial Spreadsheets + Live Browser Calculators
 
+> **Christmas & 2027 Prep Sale (25% OFF):** Use code **`LAUNCH25`** at [ledger-and-loom.vercel.app/systems/](https://ledger-and-loom.vercel.app/systems/) for **25% OFF** all 8 zero-macro 2027 Excel & Google Sheets Financial OS workbooks (`4,583` live formulas, instant download, own forever).
+
 > **Launch Special:** Use code **`LAUNCH25`** at Stripe checkout on [Ledger & Loom](https://ledger-and-loom.vercel.app/) for **25% OFF** all 8 automated 2027 Financial OS workbooks, 7 offline software apps & US/CA desk kits.
 
 ![Ledger & Loom Financial OS](https://ledger-and-loom.vercel.app/previews/fin-001-small-business-bookkeeping-os_preview.jpg)
